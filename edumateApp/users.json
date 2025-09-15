@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Alice",
+    "skills_have": ["Python", "SQL"],
+    "skills_want": ["Data Science", "ML"],
+    "goals": ["Portfolio Project"],
+    "availability": "Weekends",
+    "style": "Pair Programming"
+  },
+  {
+    "id": 2,
+    "name": "Bob",
+    "skills_have": ["ML", "Python"],
+    "skills_want": ["SQL", "Python"],
+    "goals": ["Portfolio Project"],
+    "availability": "Weekends",
+    "style": "Pair Programming"
+  },
+  {
+    "id": 3,
+    "name": "Charlie",
+    "skills_have": ["Data Science"],
+    "skills_want": ["Python"],
+    "goals": ["Portfolio Project"],
+    "availability": "Weekdays",
+    "style": "Pair Programming"
+  }
+]
