@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Matches for {{ current_user.name }}</title>
+</head>
+<body>
+    <h1>Matches for {{ current_user.name }}</h1>
+    {% if matches %}
+        <ul>
+            {% for match in matches %}
+                <li>
+                    <h2>{{ match.user.name }} (Score: {{ match.score }})</h2>
+                    <p><strong>Skills:</strong> {{ match.user.skills_have|join:", " }}</p>
+                    <p><strong>Goals:</strong> {{ match.user.goals|join:", " }}</p>
+                    <p><strong>Availability:</strong> {{ match.user.availability }}</p>
+                    <p><strong>Style:</strong> {{ match.user.style }}</p>
+                </li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No matches found.</p>
+    {% endif %}
+</body>
+</html>
